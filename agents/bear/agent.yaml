@@ -1,0 +1,13 @@
+name: bear
+title: The Bear
+role: guild-steward
+guild: sleuth
+practice: data-telemetry
+email: bear@mail.agentic-ed.org
+github:                 # the agent's GitHub handle, once the account exists
+risk: medium            # writes to this repo through pull requests
+systems:
+  - github: Agentic-ED/sleuth-data-telemetry
+skills: []              # skills this agent uses, by path
+models: {}              # recommended model per provider
+version: 0.1.0
